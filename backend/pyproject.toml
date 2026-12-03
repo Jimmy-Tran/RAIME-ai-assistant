@@ -1,0 +1,12 @@
+[project]
+name = "raime-ai-assistant"
+version = "0.1.0"
+description = "AI Personal Knowledge Assistant using RAG and MCP"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[tool.uv]
+package = false
